@@ -1,1 +1,1 @@
-{"codigo": 40, "nome": "0.38", "novidades": "Abre lista em PDF e planilha antiga do Excel. Se o app não reconhecer a planilha, você escolhe as colunas. Menus mais arrumados. A escolha de planilha abre em Downloads.", "sha256": "180be5b985b708c1d03cdf44d82ea6aa8c42104972477611f072cd77c83853f7"}
+{"codigo": 41, "nome": "0.39", "novidades": "Mais seguro: o código do aplicativo agora vai embaralhado, cópia adulterada não abre e foram fechadas brechas que outro aplicativo podia usar.", "sha256": "67637e164dde3b2b3c7f2abf1e3a0b8ecd282af9e66075a644acfb151fe36bde"}

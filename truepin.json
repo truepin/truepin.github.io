@@ -1,1 +1,1 @@
-{"codigo": 48, "nome": "0.46", "novidades": "O registro de erros e a gravação da tela agora abrem direto no Gmail, sem mostrar a lista de aplicativos. Sem o Gmail, abre o e-mail que você usa.", "sha256": "4599a2d178c73e02c4941a2e281b690148f4e309a01002c2a93d780b0c51e85b"}
+{"codigo": 49, "nome": "0.47", "novidades": "Se o aplicativo fechar sozinho, ele pode avisar o Truepin qual foi a falha. Você escolhe se quer, e nunca vai endereço, nome nem localização.", "sha256": "f85c4c8e1d21bd04915d6afcc485c48ccd396b82465a6f81589226599620ba00"}

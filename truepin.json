@@ -1,1 +1,1 @@
-{"codigo": 58, "nome": "0.56", "novidades": "A busca agora acha endereços que não estão na rota, com microfone e leitor de etiqueta ao lado. Configurações mais enxutas, com chavinhas. O aviso de entrega não cobre mais os quilômetros.", "sha256": "0e047ac4bed2b3004b584fd217b585a758c54b07b36d5721a82c9d2b408b50ef"}
+{"codigo": 59, "nome": "0.57", "novidades": "Fale o endereço com a bolinha que acompanha a sua voz. A gravação de erros agora filma só o Truepin e pode levar a sua voz.", "sha256": "91156e63e465a3b7123148f0b19f783c69f353e98f398205d7955466a407a921"}

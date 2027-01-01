@@ -1,1 +1,1 @@
-{"codigo": 47, "nome": "0.45", "novidades": "O botão de gravar a tela agora funciona. O registro de erros abre direto no e-mail, com o arquivo anexado. Na foto da etiqueta, o CEP ajuda a achar a rua quando o nome está apagado.", "sha256": "cab296548ce9dfa4b8393b45360b8195b88e12a6423d9d2d4a163186d866cfad"}
+{"codigo": 48, "nome": "0.46", "novidades": "O registro de erros e a gravação da tela agora abrem direto no Gmail, sem mostrar a lista de aplicativos. Sem o Gmail, abre o e-mail que você usa.", "sha256": "4599a2d178c73e02c4941a2e281b690148f4e309a01002c2a93d780b0c51e85b"}

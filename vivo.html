@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://firestore.googleapis.com; img-src 'self'; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Acompanhe sua entrega">
+<meta property="og:description" content="Veja a hora prevista e quantas entregas faltam antes da sua.">
+<title>Acompanhe sua entrega</title>
+<link rel="icon" href="icone.svg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f4,#10161a);--ink:light-dark(#10251b,#f2f6f3);--sub:light-dark(#4d5f56,#a9b8b0);--card:light-dark(#fff,#1a2329);--pino:#0a3b2a;--lima:#c8f31d;--risco:light-dark(#c9d3cd,#37454d)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:18px/1.45 system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:28px 18px}
+main{width:100%;max-width:440px;margin:auto 0}
+.quadro{background:var(--card);border-radius:26px;padding:28px 24px;text-align:center}
+h1{font-size:20px;font-weight:600;margin:0;color:var(--sub)}
+.grande{font-size:clamp(52px,18vw,76px);line-height:1.05;font-weight:800;margin:6px 0 2px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.grande.texto{font-size:34px;line-height:1.15;letter-spacing:0;margin:10px 0}
+.frase{font-size:19px;margin:10px 0 0;text-wrap:balance}
+.caminho{display:flex;align-items:center;justify-content:center;gap:7px;margin:24px 0 4px;height:44px}
+.caminho i{width:11px;height:11px;border-radius:50%;background:var(--risco)}
+.caminho img{width:42px;height:42px;border-radius:11px}
+.caminho svg{width:36px;height:36px}
+.pe{margin:20px 4px 0;text-align:center;font-size:15px;color:var(--sub)}
+footer{margin-top:28px;font-size:14px;color:var(--sub);text-align:center}
+a{color:inherit}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<section class="quadro" aria-live="polite">
+<h1 id="nome"></h1>
+<p class="grande texto" id="grande"></p>
+<div class="caminho" id="caminho" aria-hidden="true" hidden></div>
+<p class="frase" id="frase"></p>
+</section>
+<p class="pe" id="pe"></p>
+</main>
+<footer><span id="feito"></span> <a href="privacidade.html" id="priv"></a></footer>
+<script src="vivo.js"></script>
+</body>
+</html>
